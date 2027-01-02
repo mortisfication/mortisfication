@@ -1,5 +1,5 @@
 <p align="center"> you can all thank <a href="https://github.com/luhkliet">luhk</a> for these masterpieces </p>
-<p align="center"> i mog <a href="https://github.com/drippysoup">remy</a> btw idfk what shes on about </p>
+<p align="center"> i mog <a href="https://github.com/drippysoup">drippysoups</a> btw idfk what shes on about </p>
 <details open align="center">
 <summary>  </summary>
 <br>
